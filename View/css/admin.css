@@ -10,7 +10,6 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* Sidebar */
 .sidebar-parent-container {
   width: 237px;
   min-height: 100vh;
@@ -81,7 +80,6 @@ body {
 .side-navbar .logout a{
     color: red;
 }
-/* Main dashboard */
 .topbar {
   display: flex;
   justify-content: space-between;
@@ -213,7 +211,6 @@ body {
   color: #718096;
 }
 
-/* Summary cards */
 .summary-cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -246,7 +243,6 @@ body {
   font-size: 12px;
 }
 
-/* Appointments and right-side panels */
 .dashboard-lower {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(230px, 0.9fr);
@@ -297,7 +293,6 @@ body {
   white-space: nowrap;
 }
 
-/* Appointments table */
 .table-scroll {
   overflow-x: auto;
 }
@@ -335,7 +330,6 @@ body {
   border-bottom: none;
 }
 
-/* Appointment status labels */
 .status {
   display: inline-block;
   min-width: 88px;
@@ -360,7 +354,6 @@ body {
   color: #2464c5;
 }
 
-/* Quick actions and activity */
 .right-column {
   display: grid;
   gap: 20px;
@@ -407,7 +400,6 @@ body {
   margin: 12px 0;
 }
 
-/* Responsive layout */
 @media (max-width: 1000px) {
   .summary-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -454,13 +446,11 @@ body {
     padding: 16px;
   }
 }
-/* ===== Added for the working admin panel ===== */
 
 .hidden {
   display: none;
 }
 
-/* selected sidebar link */
 .side-navbar li.active {
   background-color: #1d405d;
 }
@@ -469,13 +459,11 @@ body {
   cursor: pointer;
 }
 
-/* Cancelled status label */
 .status.cancelled {
   background: #fde8e8;
   color: #c53030;
 }
 
-/* Manage pages: form on the left, table on the right */
 .manage-layout {
   display: grid;
   grid-template-columns: minmax(250px, 0.9fr) minmax(0, 2fr);
@@ -528,7 +516,6 @@ body {
   font-size: 13px;
 }
 
-/* Buttons (same colours as the quick action button) */
 .primary-button,
 .secondary-button,
 .small-button {
@@ -595,7 +582,6 @@ body {
   }
 }
 
-/* Logout button at the top of the sidebar */
 .side-navbar .top-logout {
   border: 1px solid rgba(255, 99, 99, 0.35);
 }
@@ -606,4 +592,85 @@ body {
 
 .side-navbar .top-logout:hover {
   background-color: rgba(255, 99, 99, 0.12);
+}
+
+.side-navbar + p {
+  margin: 20px 10px 12px;
+  font-size: 13px;
+}
+
+.admin-section {
+  margin-top: 36px;
+}
+
+a.profile {
+  text-decoration: none;
+}
+
+.status.Pending {
+  background: #fff2d9;
+  color: #a96200;
+}
+
+.status.Approved {
+  background: #e1f6ec;
+  color: #13834b;
+}
+
+.status.Completed {
+  background: #e5efff;
+  color: #2464c5;
+}
+
+.status.Cancelled {
+  background: #fde8e8;
+  color: #c53030;
+}
+
+.form-panel input.primary-button {
+  width: auto;
+}
+
+.form-panel input[readonly] {
+  color: #718096;
+}
+
+a.primary-button,
+a.secondary-button,
+a.small-button {
+  display: inline-block;
+  text-decoration: none;
+}
+
+td form,
+.panel-heading form {
+  display: inline;
+}
+
+.manage-layout .full-width {
+  grid-column: 1 / -1;
+}
+
+span.error {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #c53030;
+}
+
+.message {
+  padding: 12px 14px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.message.success {
+  color: #13834b;
+  background: #e1f6ec;
+}
+
+.message.error {
+  color: #c53030;
+  background: #fde8e8;
 }
