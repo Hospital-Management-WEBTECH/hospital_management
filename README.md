@@ -19,7 +19,7 @@ Built with PHP, MySQL, HTML, CSS, JavaScript and AJAX, using the MVC pattern.
 | --- | --- |
 | Ashfaq Khandaker | Doctor and common features (login, registration, profile, dashboard) |
 | Soharab Hossain | Administrator |
-| Syeda Tanha Hossain Progga | Patient |
+| Trisha Sarker | Patient |
 | Md. Ahnaf Azam Jafin | Pharmacist |
 
 ## How to run
